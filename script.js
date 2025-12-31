@@ -1,0 +1,28 @@
+gsap.to('.box',{
+    x:'1200px',
+    duration:1.5,
+    delay:2,
+    rotate:360,
+    borderRadius:'50%'
+})
+gsap.from('.box1',{
+    x:'1200px',
+    duration:1.5,
+    delay:2,
+    rotate:360,
+    borderRadius:'50%'
+})
+gsap.to('.box2',{
+    y:'300px',
+    duration:1.5,
+    delay:2,
+    rotate:360,
+    borderRadius:'50%',
+})
+gsap.from('.box3',{
+    y:'300px',
+    duration:1.5,
+    delay:2,
+    rotate:360,
+    borderRadius:'50%',
+})
